@@ -1,0 +1,14 @@
+{
+  "id": "hotwire_hub",
+  "version": "0.6.0",
+  "url": "https://github.com/kadi1m/hotwire-releases/releases/download/v0.6.0/hotwire_hub-0.6.0.zip",
+  "size": 4332914,
+  "sha256": "4eb6c4639ab906ce6da31fc4d9dc7e3bea2c8db53a2ded801178aac2f3c6a718",
+  "blender_min": "4.2.0",
+  "platforms": [
+    "windows-x64"
+  ],
+  "notes": "- Hotwire Hub now checks GitHub for updates when Blender starts and offers to install them\n- Fix: the weapon skins Deploy button broke the hub panel in Blender 5.2",
+  "page": "https://github.com/kadi1m/hotwire-releases/releases/tag/v0.6.0",
+  "published": "2026-11-26T15:48:48Z"
+}
